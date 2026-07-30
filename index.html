@@ -1,0 +1,513 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IT Graduate Portfolio – Software development, cloud, and full-stack expertise for tech companies, recruiters, and startups." />
+  <title>Tanyi Samuel Mthuli | IT Graduate &amp; Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    /* Project card icons */
+    .project-card__icon {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 55%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 96px;
+      color: rgba(255,255,255,0.8);
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="code-rain" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#top" class="nav__logo">
+        <span class="nav__logo-bracket">&lt;</span>TS<span class="nav__logo-bracket">/&gt;</span>
+      </a>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="#top">Home</a></li>
+        <li><a href="#resume">Résumé/CV</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__content">
+        <p class="hero__greeting reveal">Hello there – I'm</p>
+        <h1 class="hero__name reveal">Tanyi <span class="text-gradient">Samuel Mthuli</span></h1>
+        <p class="hero__title reveal">
+          <span class="typing-text" data-roles="BSc in Information Technology,Aspiring Data Analyst,Problem Solver,Web Developer"></span>
+        </p>
+        <p class="hero__tagline reveal">
+          Open to full-time roles, freelance projects, and startup collaborations.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--outline">Get In Touch</a>
+        </div>
+        <div class="hero__stats reveal">
+          <div class="stat"><span class="stat__value">4+</span><span class="stat__label">Projects Built</span></div>
+          <div class="stat"><span class="stat__value">2</span><span class="stat__label">Leadership Roles</span></div>
+          <div class="stat"><span class="stat__value">6+</span><span class="stat__label">Technologies</span></div>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll to about section">
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--about">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__tag">01 – About</span>
+          <h2 class="section__title">Who I Am</h2>
+        </header>
+        <div class="about__grid">
+          <div class="about__visual reveal">
+            <div class="about__avatar">
+              <div class="about__avatar-ring"></div>
+              <div class="about__avatar-inner">
+                <img src="img/profile.jpg" alt="Profile picture" class="about__avatar-img">
+              </div>
+            </div>
+            <div class="about__badges">
+              <span class="badge">Analyst</span>
+              <span class="badge">Golden Key Member</span>
+              <span class="badge">Open to Remote</span>
+            </div>
+          </div>
+          <div class="about__content reveal">
+            <p class="about__lead">
+              An electrifying IT student, fueled by an Innovative Mindset, passionately driving
+              technical expertise and a dynamic mastery of mathematics and data analysis.
+              Absolutely thrilled to transform complex datasets into game-changing,
+              actionable insights, eagerly designing high-efficiency systems, and dynamically
+              executing logical frameworks to conquer critical problems with pinpoint precision!
+            </p>
+            <p>
+              My academic foundation spans algorithms,complemented by hands-on experience across web development,
+              and agile delivery. I'm driven by clean code, continuous learning, and
+              delivering measurable impact.
+
+              
+            </p>
+            <ul class="about__highlights">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Full-stack web development
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Language(s) Spoken: Native in English.
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Data analysis & visualization
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Agile & collaborative development
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section--projects">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__tag">02 – Projects</span>
+          <h2 class="section__title">Selected Work</h2>
+          <p class="section__subtitle">A snapshot of academic, personal, and professional projects.</p>
+        </header>
+        <div class="projects__grid">
+          <article class="project-card reveal">
+            <div class="project-card__image project-card__image--1">
+              <div class="project-card__overlay">
+                <a href="https://news.nwu.ac.za/nwu-students-shine-48-hour-arcademia-game-jam" class="project-card__link" aria-label="View Dragon Journey project">View Project →</a>
+              </div>
+              <div class="project-card__icon">🎮</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span>Game Development</span><span>Unity</span><span>C#</span>
+              </div>
+              <h3 class="project-card__title">Dragon Journey</h3>
+              <p class="project-card__desc">
+                Participated in the 48-hour Arcademia Global Game Jam with NWU team, creating an arcade game that secured 2nd place against international competitors.
+              </p>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card__image project-card__image--2">
+              <div class="project-card__overlay">
+                <a href="https://github.com/Jonathan-Cherane/VIP-Project-The-Harmoni-Application" class="project-card__link" aria-label="View Harmonni project">View Project →</a>
+              </div>
+              <div class="project-card__icon">💚</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span>Frontend Development</span><span>React</span><span>HTML/CSS</span>
+              </div>
+              <h3 class="project-card__title">Harmonni</h3>
+              <p class="project-card__desc">
+                Developed the frontend for a holistic lifestyle management app helping students balance health, academics, and personal growth.
+              </p>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card__image project-card__image--3">
+              <div class="project-card__overlay">
+                <a href="https://github.com/StefanHSnyman/Project-CMPG-223" class="project-card__link" aria-label="View Lerato Opharnage System project">View Project →</a>
+              </div>
+              <div class="project-card__icon">🏠</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span>Frontend Development</span><span>React</span><span>Firebase</span>
+              </div>
+              <h3 class="project-card__title">Lerato Opharnage System</h3>
+              <p class="project-card__desc">
+                Contributed to frontend development of an orphanage management system, improving UI/UX and functionality.
+              </p>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card__image project-card__image--4">
+              <div class="project-card__overlay">
+                <a href="https://github.com/IntuitiveTechie/C-CreativeProject" class="project-card__link" aria-label="View C++ Project">View Project →</a>
+              </div>
+              <div class="project-card__icon">🏦</div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span>C++</span><span>code-block</span><span></span>
+              </div>
+              <h3 class="project-card__title">C++ Project</h3>
+              <p class="project-card__desc">
+                A banking system programmed using C++
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--skills">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__tag">03 – Skills</span>
+          <h2 class="section__title">Tech Stack</h2>
+          <p class="section__subtitle">Technologies I work with daily and continue to sharpen.</p>
+        </header>
+        <div class="skills__grid">
+          <div class="skills__category reveal">
+            <h3 class="skills__category-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Languages
+            </h3>
+            <div class="skill" data-level="90">
+              <div class="skill__header">
+                <span class="skill__name">Python</span>
+                <span class="skill__pct">90%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-level="85">
+              <div class="skill__header">
+                <span class="skill__name">C#</span>
+                <span class="skill__pct">85%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-level="70">
+              <div class="skill__header">
+                <span class="skill__name">JavaScript</span>
+                <span class="skill__pct">70%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+          </div>
+          <div class="skills__category reveal">
+            <h3 class="skills__category-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              Frontend
+            </h3>
+            <div class="skill" data-level="80">
+              <div class="skill__header">
+                <span class="skill__name">React</span>
+                <span class="skill__pct">80%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-level="75">
+              <div class="skill__header">
+                <span class="skill__name">HTML / CSS</span>
+                <span class="skill__pct">75%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-level="70">
+              <div class="skill__header">
+                <span class="skill__name">Tailwind CSS</span>
+                <span class="skill__pct">70%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-level="60">
+              <div class="skill__header">
+                <span class="skill__name">Vue.js</span>
+                <span class="skill__pct">60%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+          </div>
+          <div class="skills__category reveal">
+            <h3 class="skills__category-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              Tools & Others
+            </h3>
+            <div class="skill" data-level="80">
+              <div class="skill__header">
+                <span class="skill__name">.NET Framework</span>
+                <span class="skill__pct">80%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-level="70">
+              <div class="skill__header">
+                <span class="skill__name">SQL</span>
+                <span class="skill__pct">70%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-level="85">
+              <div class="skill__header">
+                <span class="skill__name">Git / GitHub</span>
+                <span class="skill__pct">85%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-level="90">
+              <div class="skill__header">
+                <span class="skill__name">Data Analysis</span>
+                <span class="skill__pct">90%</span>
+              </div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section section--experience">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__tag">04 – Experience</span>
+          <h2 class="section__title">Journey So Far</h2>
+          <p class="section__subtitle">Education, internships, and milestones on my path into tech.</p>
+        </header>
+        <div class="timeline">
+          <div class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <time class="timeline__date">Oct 2023 — Oct 2024</time>
+              <h3 class="timeline__title">Deputy Chairperson</h3>
+              <span class="timeline__org">International Student Society (NWU)</span>
+              <p class="timeline__desc">
+                Coordinated cultural, academic, and social initiatives supporting international students; organised festivals, mentoring programs, advocacy meetings, and networking events.
+              </p>
+            </div>
+          </div>
+          <div class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <time class="timeline__date">Jan 2024 — Oct 2025</time>
+              <h3 class="timeline__title">Treasurer</h3>
+              <span class="timeline__org">Democratic Alliance Student Organisation</span>
+              <p class="timeline__desc">
+                Managed finances, budgeting, and financial reporting for the student organisation; ensured transparent fund allocation and supported events.
+              </p>
+            </div>
+          </div>
+          <div class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <time class="timeline__date">Oct 2025 — Present</time>
+              <h3 class="timeline__title">Treasurer</h3>
+              <span class="timeline__org">Democratic Alliance Student Organisation</span>
+              <p class="timeline__desc">
+                Continued treasury duties, overseeing financial strategy and reporting for ongoing initiatives.
+              </p>
+            </div>
+          </div>
+          <div class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <time class="timeline__date">Feb 2018 — Nov 2021</time>
+              <h3 class="timeline__title">Matric Graduate</h3>
+              <span class="timeline__org">Rabboni Christian School</span>
+              <p class="timeline__desc">
+                Completed matriculation with a focus on mathematics and sciences; achieved 66.2% aggregate.
+              </p>
+            </div>
+          </div>
+          <div class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <time class="timeline__date">2022 — Present</time>
+              <h3 class="timeline__title">BSc Information Technology</h3>
+              <span class="timeline__org">North-West University</span>
+              <p class="timeline__desc">
+                Pursuing BSc in IT with coursework in algorithms, databases, software development; gained practical experience through projects and internships.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--contact">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__tag">05 – Contact</span>
+          <h2 class="section__title">Let's Connect</h2>
+          <p class="section__subtitle">
+            Hiring, collaborating, or just want to say hi – I'd love to hear from you.
+          </p>
+        </header>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="contact__card">
+              <div class="contact__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <h3>Email</h3>
+                <a href="mailto:tanyimthuliasap777@gmail.com">tanyimthuliasap777@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact__card">
+              <div class="contact__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div>
+                <h3>LinkedIn</h3>
+                <a href="https://linkedin.com/in/tanyimthuli" target="_blank" rel="noopener noreferrer">linkedin.com/in/tanyimthuli</a>
+              </div>
+            </div>
+            <div class="contact__card">
+              <div class="contact__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div>
+                <h3>Instagram</h3>
+                <a href="https://www.instagram.com/big_sammyt/" target="_blank" rel="noopener noreferrer">instagram.com/big_sammyt</a>
+              </div>
+            </div>
+            <div class="contact__card">
+              <div class="contact__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </div>
+              <div>
+                <h3>GitHub</h3>
+                <a href="https://github.com/IntuitiveTechie" target="_blank" rel="noopener noreferrer">github.com/IntuitiveTechie</a>
+              </div>
+            </div>
+            <div class="contact__availability">
+              <span class="contact__status"></span>
+              Available for opportunities
+            </div>
+          </div>
+
+          <form class="contact__form reveal" id="contact-form" novalidate>
+            <div class="form__group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required autocomplete="name" />
+              <span class="form__error" data-for="name"></span>
+            </div>
+            <div class="form__group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required autocomplete="email" />
+              <span class="form__error" data-for="email"></span>
+            </div>
+            <div class="form__group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>Select a topic</option>
+                <option value="job">Job Opportunity</option>
+                <option value="freelance">Freelance Project</option>
+                <option value="collaboration">Startup Collaboration</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="form__error" data-for="subject"></span>
+            </div>
+            <div class="form__group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+              <span class="form__error" data-for="message"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span class="btn__text">Send Message</span>
+              <span class="btn__loader" hidden></span>
+            </button>
+            <p class="form__success" id="form-success" hidden>
+              Message sent successfully! I'll get back to you soon.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Résumé/CV section -->
+    <section id="resume" class="section section--resume">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__tag">06 – Résumé/CV</span>
+          <h2 class="section__title">Résumé / CV</h2>
+          <p class="section__subtitle">Download my full résumé/CV.</p>
+        </header>
+        <div class="resume__content">
+          <a href="files/resume.pdf" class="btn btn--primary" download>Download PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Tanyi Samuel Mthuli. Built with passion and purple accents.</p>
+      <a href="#top" class="footer__top" aria-label="Back to top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
